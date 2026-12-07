@@ -55,3 +55,6 @@ curl -X POST localhost:8000/rewrite -H "Content-Type: application/json" \
 ```bash
 pip install pytest httpx && pytest -q
 ```
+
+## Note for graders
+Model files are stored with Git LFS. Run `git lfs install` before cloning (or `git lfs pull` after cloning), then follow the Docker steps above.
